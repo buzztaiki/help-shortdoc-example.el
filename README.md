@@ -2,6 +2,14 @@
 
 This package allows to display shortdoc examples to `*Help*` buffer.
 
+> [!CAUTION]
+> This package is archived because the same functionality can now be achieved in Emacs 30. Please use `shortdoc-help-fns-examples-function`.
+>
+> e.g.
+> ```lisp
+> (add-hook 'help-fns-describe-function-functions #'shortdoc-help-fns-examples-function)
+> ```
+
 ## Usage
 
 Add the following to your init file:
